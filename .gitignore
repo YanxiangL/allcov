@@ -46,3 +46,4 @@ __pycache__/
 
 # Model power spectrum code; kept separate from thecov
 PS_code/
+DESI_Y1_mocks/
