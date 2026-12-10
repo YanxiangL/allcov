@@ -11,6 +11,8 @@ dependencies = [
     "healpy>=1.19.0",
     "mockfactory",
     "mpi4py>=4.1.1",
+    "mpytools",
+    "numba>=0.68.1",
     "numexpr>=2.14.1",
     "numpy>=2.4.4",
     "powercovfft",
@@ -22,6 +24,14 @@ dependencies = [
     "tqdm>=4.67.3",
 ]
 
+[project.optional-dependencies]
+fast = [
+    "numba>=0.68.1",
+]
+plot = [
+    "matplotlib>=3.11.2",
+]
+
 [tool.uv.sources]
 mockfactory = { git = "https://github.com/cosmodesi/mockfactory.git" }
 pypower = { git = "https://github.com/cosmodesi/pypower.git" }
@@ -29,6 +39,7 @@ powercovfft = { git = "https://github.com/archaeo-pteryx/PowerSpecCovFFT.git" }
 cosmoprimo = { git = "https://github.com/cosmodesi/cosmoprimo.git" }
 pycorr = { git = "https://github.com/cosmodesi/pycorr.git" }
 pyclass = { git = "https://github.com/adematti/pyclass.git" }
+mpytools = { git = "https://github.com/cosmodesi/mpytools" }
 
 [tool.hatch.build.targets.wheel]
 packages = ["thecov"]
